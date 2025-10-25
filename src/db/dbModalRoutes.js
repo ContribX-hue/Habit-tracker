@@ -6,6 +6,7 @@ import Diary from '../components/Diary/Diary';
 import HabitEditor from '../components/HabitEditor/HabitEditor';
 import Menu from '../components/Menu/Menu';
 import Statistics from '../components/Statistics/Statistics';
+import MilestoneSystem from '../components/Achievements/MilestoneSystem';
 
 const modalRoutes = [
 	{
@@ -39,6 +40,10 @@ const modalRoutes = [
 	{
 		path: 'statistics',
 		element: <Statistics />
+	},
+	{
+		path: 'milestones',
+		element: <MilestoneSystem />
 	}
 ];
 

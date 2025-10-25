@@ -19,6 +19,7 @@ import { FaShareAltSquare } from 'react-icons/fa';
 import { FaCalendarCheck } from 'react-icons/fa';
 import { FaCalendarTimes } from 'react-icons/fa';
 import { FaChartSimple } from 'react-icons/fa6';
+import { FaTrophy } from 'react-icons/fa';
 
 // --- Variants:START ---
 const bgVariants = {
@@ -113,6 +114,20 @@ function HabitMenu(props) {
 			habitTitle: title,
 			colorIndex: colorIndex,
 			modalTitle: title,
+		},
+		null,
+		true
+	], [
+		<FaTrophy />,
+		'Milestones',
+		darkenedColor,
+		'/modal/milestones',
+		{
+			habitTitle: title,
+			colorIndex: colorIndex,
+			modalTitle: `${title} - Milestones`,
+			completedDays,
+			frequency
 		},
 		null,
 		true

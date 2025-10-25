@@ -1,0 +1,75 @@
+.milestoneSystem {
+  padding: 1rem;
+  background-color: var(--bg-color-primary);
+  border-radius: var(--border-radius-primary);
+}
+
+.milestonesGrid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.milestone {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  background-color: var(--bg-color-secondary);
+  border-radius: var(--border-radius-secondary);
+  transition: transform 0.2s ease;
+}
+
+.milestone:hover {
+  transform: translateY(-2px);
+}
+
+.milestoneIcon {
+  font-size: 2rem;
+  margin-right: 1rem;
+  color: var(--text-color-secondary);
+}
+
+.achieved .milestoneIcon {
+  color: gold;
+}
+
+.milestoneInfo {
+  flex: 1;
+}
+
+.milestoneInfo h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  color: var(--text-color-primary);
+}
+
+.milestoneInfo p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+  color: var(--text-color-secondary);
+}
+
+.progressBar {
+  height: 4px;
+  background-color: var(--bg-color-tertiary);
+  border-radius: 2px;
+  margin: 0.5rem 0;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background-color: var(--accent-color, #4CAF50);
+  transition: width 0.3s ease;
+}
+
+.progressText {
+  font-size: 0.8rem;
+  color: var(--text-color-secondary);
+}
+
+@media screen and (min-width: 768px) {
+  .milestonesGrid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  }
+}
